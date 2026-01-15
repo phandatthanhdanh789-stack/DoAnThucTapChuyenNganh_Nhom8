@@ -14,7 +14,7 @@
 - **Bước 1:** Tải mã nguồn về máy và giải nén.
 - **Bước 2:** Mở Terminal chạy lệnh `composer install` và `npm install`.
 - **Bước 3:** Tạo database tên `donhang_db` trong phpMyAdmin.
-- **Bước 4:** Import file `donhang_db (3).sql` (có sẵn trong thư mục này) vào database.
+- **Bước 4:** Import file `donhang_db (3).sql` vào database.
 - **Bước 5:** Cấu hình file `.env` cho khớp với database local.
 - **Bước 6:** Chạy lệnh `php artisan storage:link` để hiển thị hình ảnh sản phẩm.
 - **Bước 7:** Khởi động dự án bằng lệnh `php artisan serve`.
